@@ -1,0 +1,17 @@
+{
+  "title" : "Clinically validated dataset of 435 human colons segmented from CT colonography.",
+  "authors" : ["Martina Finocchiaro", "Ronja Stern", "Rikke Vilhelmsborg", "Abraham George Smith", "Jens Petersen", "Kristoffer Cold", "Lars Konge", "Kenny Erleben", "Melanie Ganz"],
+  "venue" : "",
+  "year" : "2025",
+  "month" : "December",
+  "corresponding": "False",
+  "reviewed": "False",
+  "type": "journal",
+  "doi-link" : "X",
+  "publisher-link": "X",
+  "icon-link" : "finocchiaro.ea25b.png",
+  "paper-link" : "finocchiaro.ea25b.pdf",
+  "web-link" : "https://osf.io/8tkpm/overview",
+  "code-link" : "https://github.com/horizon-europe-2023-ire/colon-segmentation-dataset",
+  "abstract" : "High-quality segmentation datasets are essential for advancing AI applications in medical imaging. However, it is challenging to generate such datasets for highly variable and complex organs selike the colon. We introduce a dataset of 435 human colons, segmented from Computed Tomography Colonography (CTC) obtained from the publicly available The Cancer Imaging Archive (TCIA). Each scan includes a mask of the whole colon, including collapsed segments and the fluid, and a mask of only the gas-filled parts of the colon. The colon segmentation accuracy has been clinically validated by an expert abdominal radiologist. This is the first open-access dataset of segmented colons derived from CTC. This resource enables population-scale radiologic studies, supports the development of AI-based image analysis tools, and facilitates the creation of anatomically accurate digital models and simulators, both virtual and physical."
+}

@@ -1,0 +1,18 @@
+{
+  "title" : "Neural Kinematic Bases for Fluids.",
+  "authors" : ["Yibo Liu", "Paul Kry", "Kenny Erleben", "Noam Aigerman", "Sune Darkner", "Teseo Schneider"],
+  "venue" : "To be filled",
+  "doi-link" : "https://arxiv.org/abs/2504.15657",
+  "publisher-link": "https://arxiv.org/abs/2504.15657",
+  "icon-link" : "liu.ea25.png",
+  "paper-link" : "liu.ea25.pdf",
+  "arxiv-link" : "https://arxiv.org/abs/2504.15657",
+  "video-link" : "liu.ea25.mp4",
+  "month" : "December",
+  "year" : "2025",
+  "corresponding": "False",
+  "reviewed": "True",
+  "type": "conference",
+  "BFI": "1",
+  "abstract" : "We propose mesh-free fluid simulations that exploit a kinematic neural basis for velocity fields represented by an MLP. We design a set of losses that ensures that these neural bases satisfy fundamental physical properties such as orthogonality, divergence-free, boundary alignment, and smoothness. Our neural bases can then be used to fit an input sketch of a flow, which will inherit the same fundamental properties from the bases. We then can animate such flow in real-time using standard time integrators. Our neural bases can accommodate different domains and naturally extend to three dimensions."
+}

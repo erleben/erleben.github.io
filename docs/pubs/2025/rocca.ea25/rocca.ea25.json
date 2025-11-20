@@ -1,0 +1,18 @@
+{
+  "title" : "Policy-Space Diffusion for Physics-Based Character Animation.",
+  "authors" : ["Michele Rocca", "Sune Darkner", "Kenny Erleben", "Sheldon Andrews"],
+  "venue" : "ACM Transactions on Graphics, Volume 44, Issue 3, Article No.: 25, Pages 1 - 18.",
+  "doi-link" : "https://doi.org/10.1145/3732285",
+  "publisher-link": "https://dl.acm.org/doi/full/10.1145/3732285",
+  "icon-link" : "rocca.ea25.png",
+  "paper-link" : "rocca.ea25.pdf",
+  "video-link" : "https://www.youtube.com/watch?v=X8uhozK4gm0",
+  "web-link" : "https://michelerocca.github.io/projects/policy-space_diffusion/",
+  "month" : "May",
+  "year" : "2025",
+  "corresponding": "False",
+  "reviewed": "True",
+  "type": "journal",
+  "BFI": "1",
+  "abstract" : "Adapting motion to new contexts in digital entertainment often demands fast agile prototyping. State-of-the-art techniques use reinforcement learning policies for simulating the underlined motion in a physics engine. Unfortunately, policies typically fail on unseen tasks and it is too time-consuming to fine-tune the policy for every new morphological, environmental, or motion change. We propose a novel point of view on using policy networks as a representation of motion for physics-based character animation. Our policies are compact, tailored to individual motion tasks, and preserve similarity with nearby tasks. This allows us to view the space of all motions as a manifold of policies where sampling substitutes training. We obtain memory-efficient encoding of motion that leverages the characteristics of control policies such as being generative, and robust to small environmental changes. With this perspective, we can sample novel motions by directly manipulating weights and biases through a Diffusion Model. Our newly generated policies can adapt to previously unseen characters, potentially saving time in rapid prototyping scenarios. Our contributions include the introduction of Common Neighbor Policy regularization to constrain policy similarity during motion imitation training making them suitable for generative modeling; a Diffusion Model adaptation for diverse morphology; and an open policy dataset. The results show that we can learn non-linear transformations in the policy space from labeled examples, and conditionally generate new ones. In a matter of seconds, we sample a batch of policies for different conditions that show comparable motion fidelity metrics as their respective trained ones."
+}

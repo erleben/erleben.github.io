@@ -1,0 +1,16 @@
+{
+  "title" : "Alternating Spatial-Temporal Optimization for Continuous Collision Detection of Signed Distance Fields.",
+  "authors" : ["Rasmus Gabelgaard Nielsen", "Kenny Erleben"],
+  "venue" : "Computer Graphics Forum, volume 45, number 8",
+  "year" : "2026",
+  "month" : "July",
+  "corresponding": "False",
+  "reviewed": "False",
+  "type": "techreport",
+  "doi-link" : "https://doi.org/10.1111/cgf.70570",
+  "publisher-link": "https://diglib.eg.org/handle/10.1111/cgf70570",
+  "icon-link" : "nielsen.erleben.26.png",
+  "paper-link" : "nielsen.erleben.26.pdf",
+  "video-link" : "https://youtu.be/B3Y0r_MlBqg",
+  "abstract" : "We present a fast, robust method for continuous collision detection (CCD) directly between pairs of complex signed distance fields (SDFs). By casting CCD as an alternating spatio-temporal optimization and driving a small set of smartly sampled surface points along SDF tangent spaces, our approach avoids dense sampling or triangle meshes entirely. The result is real-time SDF-SDF time-of-impact queries—often within 1 ms on a single CPU core—even for highly detailed, non-convex geometry undergoing fast spinning motion. This is, to our knowledge, the first practical CCD method operating directly on SDF pairs."
+}

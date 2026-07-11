@@ -5,21 +5,22 @@ layout : default
 
 # Welcome
 
-My name is Kenny Erleben. I am a full professor in computer graphics and simulation at the Department of Computer Science, University of Copenhagen, Denmark.
+My name is Kenny Erleben. 
+
+I am the CEO of the company DARERL ApS (DARERL ApS is a Danish company that develops data solutions and software for testing medical devices). DARERL ApS was founded in Marts 2024.  DARERL ApS is a spinout of the Horizon Europe RIA project, Intelligent Robotic Endoscopes (IRE) for Improved Healthcare Services, (IRE), [https://ire4health.eu/](https://ire4health.eu/), that was started in March 2024.
+
+I am a full professor in computer graphics and simulation at the Department of Computer Science, University of Copenhagen, Denmark.
 
 <img  src="/assets/img/kenny.jpg" alt="Kenny Erleben" width="128"/>
 
-I am leading a research section named <a class="link_button" href="https://di.ku.dk/english/research/image/">IMAGE</a>. One can read more about the IMAGE research section on this <a class="link_button" href="https://diku-dk.github.io/IMAGE/">web-site</a>. IMAGE has about 10 faculty staff, 2 Postdocs and 20 PhDs. The numbers fluctuate a bit depending on funding and projects that we are involved in. IMAGE is organized into smaller research teams, my own team is called RAINBOW and has about 15 people.
-
-In my team we are really interested in how to build simulators and how to use data-driven approaches together with simulation. Hence, our work ranges from inventing new numerical methods for simulation to use simulation for generating data for machine learning or learning physical models from real-world data. Some topics that I am currently very much interested in are:
+I am really interested in how to build simulators and how to use data-driven approaches together with simulation. Hence, my work ranges from inventing new numerical methods for simulation to use simulation for generating data for machine learning or learning physical models from real-world data. Some topics that I am currently very much interested in are:
 
 - High fidelity contact simulations with complex geometry.
-- Differentiable simulation for computer-based design and control of medical devices and soft-robots.
-- Data-driven constitutive equations for more accurate simulations.
-- Automated creation of large scale finite-element model collections from medical images (digital populations).
-- Using digital twins or rather digital populations for in-silico (computerized) clinical testing.
+- Differentiable simulation for computer-based design and control of medical devices.
+- Automated creation of large-scale finite-element model collections from medical images (populations of virtual human twins).
+- Using virtual human twins for in-silico (computerized) clinical testing and trials.
 
-All of the above items have one common challenge that need to be solved, namely that someone has to invent and build a simulator.
+All the above items have one common challenge that needs to be solved, namely that someone has to invent and build a simulator.
 
 One can have a glimpse at the kind of research topics that I really like to work with from the selection of research papers on this <a class="link_button" href="/publications/">publications</a> page. Many of the works on this page have links to movies and supplementary material as well.
 
@@ -28,7 +29,7 @@ One can have a glimpse at the kind of research topics that I really like to work
 I use these mostly for sharing news about scientific events or research results.
 
 - LinkedIn: <a class="link_button" href="https://www.linkedin.com/in/kenny-erleben-1054aa2">kenny-erleben-1054aa2</a>
-- Twitter: <a class="link_button" href="https://twitter.com/KErleben">KErleben</a>
+- YouTube: [youtube.com/@kennyerleben380](https://www.youtube.com/@kennyerleben380)
 
 ## Coding
 
@@ -48,7 +49,7 @@ My physical address is this
   <tr><td>Address:</td><td>Kenny Erleben, Professor, Ph.D.</td></tr>
 	<tr><td></td><td>University of Copenhagen</td></tr>
 	<tr><td></td><td>Department of Computer Science</td></tr>
-	<tr><td></td><td>Universitetsparken 1</td></tr>
+	<tr><td></td><td>Vermundsgade 5</td></tr>
 	<tr><td></td><td>2100 K&#248;benhavn &Oslash;</td></tr>
 	<tr><td>Office:</td> <td>3.2.07</td> </tr>
 </table>

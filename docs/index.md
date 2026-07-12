@@ -51,5 +51,4 @@ My physical address is this
 	<tr><td></td><td>Department of Computer Science</td></tr>
 	<tr><td></td><td>Vermundsgade 5</td></tr>
 	<tr><td></td><td>2100 K&#248;benhavn &Oslash;</td></tr>
-	<tr><td>Office:</td> <td>3.2.07</td> </tr>
 </table>

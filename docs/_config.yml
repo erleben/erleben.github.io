@@ -12,5 +12,6 @@ plugins:
 exclude:
   - scripts
   - tests
+  - vendor
   - Gemfile
   - Gemfile.lock

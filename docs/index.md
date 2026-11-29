@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Home
-description: Kenny Erleben is a professor of computer graphics and simulation at the University of Copenhagen and CEO of DARERL ApS.
+description: Kenny Erleben is a professor of computer graphics and simulation at the University of Copenhagen and co-founder of DARERL ApS.
 ---
 
 <section class="home-hero">
@@ -12,6 +12,7 @@ description: Kenny Erleben is a professor of computer graphics and simulation at
     <div class="hero-actions">
       <a class="button button--primary" href="/publications/">Explore my research</a>
       <a class="button button--secondary" href="/opportunities/">Research opportunities</a>
+      <a class="button button--secondary" href="/supervision/">Supervision opportunities</a>
     </div>
   </div>
   <div class="portrait-frame">
@@ -27,13 +28,13 @@ description: Kenny Erleben is a professor of computer graphics and simulation at
   </div>
   <div class="prose-large">
     <p>I am a full professor in computer graphics and simulation at the Department of Computer Science, University of Copenhagen.</p>
-    <p>I am also CEO of <strong>DARERL ApS</strong>, a Danish company developing data solutions and software for testing medical devices. DARERL was founded in March 2024 as a spinout of the Horizon Europe project <a href="https://ire4health.eu/">Intelligent Robotic Endoscopes for Improved Healthcare Services</a>.</p>
+    <p>I co-founded <a href="https://darerl.com/"><strong>DARERL ApS</strong></a>, a Danish company developing data solutions and software for testing medical devices. Founded in March 2024 as a University of Copenhagen spinout, DARERL was created to translate research in digital anatomy, simulation, and virtual human twins into medical-device engineering.</p>
     <p class="subpage-link"><a href="/biography/">Read the short biography <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
 <section class="content-section">
-  <p class="eyebrow">Current focus</p>
+  <p class="eyebrow">Research themes</p>
   <h2>From numerical foundations to clinical applications.</h2>
   <div class="focus-grid">
     <article><span>01</span><h3>Contact simulation</h3><p>High-fidelity contact simulations for complex geometry and challenging material interactions.</p></article>
@@ -55,6 +56,7 @@ description: Kenny Erleben is a professor of computer graphics and simulation at
 <section class="content-section link-columns">
   <div><p class="eyebrow">Explore &amp; connect</p><h2>More</h2></div>
   <div class="link-list">
+    <a href="/supervision/"><span>Student supervision</span><small>Bachelor’s and master’s thesis projects for students enrolled at DIKU</small></a>
     <a href="/opportunities/"><span>Opportunities</span><small>PhD, postdoc, research-assistant, internship, and visiting-research routes</small></a>
     <a href="/software/"><span>Software</span><small>Open-source projects and research tools</small></a>
     <a href="https://www.linkedin.com/in/kenny-erleben-1054aa2"><span>LinkedIn</span><small>Research news and professional updates</small></a>

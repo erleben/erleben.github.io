@@ -19,12 +19,14 @@ description: Research opportunities with Kenny Erleben for prospective PhD resea
     <p class="eyebrow">Before you contact me</p>
     <h2>Start with fit, evidence, and funding.</h2>
     <ol>
-      <li><span>Research fit</span><p>Connect a focused question to my current work.</p></li>
+      <li><span>Research fit</span><p>Connect a focused question to my research programme.</p></li>
       <li><span>Evidence</span><p>Show relevant publications or substantial technical work.</p></li>
       <li><span>Funding</span><p>Apply to an advertised position or identify a full-funding route.</p></li>
     </ol>
   </aside>
 </header>
+
+<p class="subpage-link"><a href="/supervision/">Already enrolled at DIKU? Read about bachelor’s and master’s thesis supervision.</a></p>
 
 <section class="content-section opportunity-section" id="fit">
   <div class="opportunity-heading">
@@ -33,7 +35,7 @@ description: Research opportunities with Kenny Erleben for prospective PhD resea
       <h2>A good proposal starts with a close match.</h2>
     </div>
     <div class="prose-large">
-      <p>I consider proposals that align closely with my current research. For PhD and postdoctoral enquiries, a strong match normally includes peer-reviewed work in computer graphics or a related field, with a substantial focus on simulation, animation, or both.</p>
+      <p>I consider proposals that align closely with the research themes described here. For PhD and postdoctoral enquiries, a strong match normally includes peer-reviewed work in computer graphics or a related field, with a substantial focus on simulation, animation, or both.</p>
       <p>For research-assistant, internship, and visiting-research enquiries, comparable evidence can include a strong thesis, research code, or a substantial technical project.</p>
     </div>
   </div>
@@ -64,7 +66,7 @@ description: Research opportunities with Kenny Erleben for prospective PhD resea
     <article>
       <span>Postdoc</span>
       <h3>Independent research</h3>
-      <p>Propose a project that extends my current programme and demonstrates a strong publication record, methodological independence, and clear funding eligibility.</p>
+      <p>Propose a project that extends my research programme and demonstrates a strong publication record, methodological independence, and clear funding eligibility.</p>
       <a href="https://employment.ku.dk/all-vacancies/">Advertised vacancies</a>
     </article>
     <article>
@@ -120,7 +122,7 @@ description: Research opportunities with Kenny Erleben for prospective PhD resea
     <p class="prose-large">Generic enquiries are difficult to evaluate. A concise, specific first message should establish the research question, your preparation, and a viable route to funding.</p>
   </div>
   <div class="proposal-grid">
-    <article><span>Research statement</span><p>Define the question, outline your approach, and explain how it connects to my current work.</p></article>
+    <article><span>Research statement</span><p>Define the question, outline your approach, and explain how it connects to my research programme.</p></article>
     <article><span>Funding strategy</span><p>Name the scheme or sponsor, confirm your eligibility, give the deadline, and explain how the full costs will be covered.</p></article>
     <article><span>Evidence &amp; logistics</span><p>Attach a CV, link your most relevant work, state the role you seek, and give a realistic start date and duration.</p></article>
   </div>

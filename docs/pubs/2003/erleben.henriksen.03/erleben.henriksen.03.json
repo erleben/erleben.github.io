@@ -1,18 +1,22 @@
 {
-  "title" : "Scripted Bodies and Spline-driven Animation.",
-  "authors" : ["Kenny Erleben", "Knud Henriksen"],
-  "abstract" : "",
-  "doi-link" : "",
-  "video-link" : "",
-  "publisher-link": "https://di.ku.dk/forskning/Publikationer/tekniske_rapporter/tekniske-rapporter-2002/02-04.pdf",
-  "venue" : "In J. Lander (Ed.), Graphics Programming Methods, Charles River Media, Pages 37-50.",
-  "paper-link" : "erleben.henriksen.03.pdf",
-  "icon-link" : "erleben.henriksen.03.png",
-  "code-link": "",
-  "month" : "January",
-  "year" : "2003",
-  "corresponding": "True",
-  "reviewed": "True",
-  "type": "Chapter",
-  "BFI": "None"
+  "title": "Scripted Bodies and Spline-driven Animation.",
+  "authors": [
+    "Kenny Erleben",
+    "Knud Henriksen"
+  ],
+  "venue": "In J. Lander (Ed.), Graphics Programming Methods, Charles River Media, Pages 37-50.",
+  "year": 2003,
+  "corresponding": true,
+  "reviewed": true,
+  "type": "book_chapter",
+  "icon": "erleben.henriksen.03.png",
+  "month": "January",
+  "links": {
+    "paper": [
+      "erleben.henriksen.03.pdf"
+    ],
+    "publisher": [
+      "https://di.ku.dk/forskning/Publikationer/tekniske_rapporter/tekniske-rapporter-2002/02-04.pdf"
+    ]
+  }
 }

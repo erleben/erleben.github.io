@@ -1,4 +1,9 @@
 {
-  "title" : "2D Ball simulator with Proximal Operators (PROXBALLS)",
-  "code-link": "https://github.com/erleben/PROXBALLS",
+  "title": "PROXBALLS",
+  "description": "A two-dimensional ball simulator using proximal operators.",
+  "links": {
+    "code": [
+      "https://github.com/erleben/PROXBALLS"
+    ]
+  }
 }

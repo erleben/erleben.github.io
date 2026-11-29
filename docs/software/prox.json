@@ -1,4 +1,9 @@
 {
-  "title" : "PROX MATCHSTICK.",
-  "code-link": "https://github.com/diku-dk/prox",
+  "title": "PROX",
+  "description": "Simulation tools based on proximal operators.",
+  "links": {
+    "code": [
+      "https://github.com/diku-dk/prox"
+    ]
+  }
 }

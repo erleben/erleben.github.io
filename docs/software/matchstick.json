@@ -1,4 +1,9 @@
 {
-  "title" : "Matchstick Friction Model using Proximal Operators (PROX MATCHSTICK).",
-  "code-link": "https://github.com/erleben/matchstick",
+  "title": "PROX Matchstick",
+  "description": "A matchstick friction model using proximal operators.",
+  "links": {
+    "code": [
+      "https://github.com/erleben/matchstick"
+    ]
+  }
 }

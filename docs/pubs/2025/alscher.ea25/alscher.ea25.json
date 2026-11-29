@@ -1,15 +1,29 @@
 {
-  "title" : "Collision Constraints and Diffeomorphisms: Dealing With Physics in Deformable Image Registration.",
-  "authors" : ["Thomas Alscher", "Jens Petersen", "Francois Lauze", "Kenny Erleben", "Sune Darkner"],
-  "venue" : "IEEE Access, Volume 13, pages 139236 - 139255.",
-  "year" : "2025",
-  "month" : "July",
-  "corresponding": "False",
-  "reviewed": "True",
+  "title": "Collision Constraints and Diffeomorphisms: Dealing With Physics in Deformable Image Registration.",
+  "authors": [
+    "Thomas Alscher",
+    "Jens Petersen",
+    "Francois Lauze",
+    "Kenny Erleben",
+    "Sune Darkner"
+  ],
+  "venue": "IEEE Access, Volume 13, pages 139236 - 139255.",
+  "year": 2025,
+  "corresponding": false,
+  "reviewed": true,
   "type": "journal",
-  "doi-link" : "https://doi.org/10.1109/ACCESS.2025.3588760",
-  "publisher-link": "https://ieeexplore.ieee.org/abstract/document/11079567",
-  "icon-link" : "alscher.ea25.png",
-  "paper-link" : "alscher.ea25.pdf",
-  "abstract" : "Discontinuous displacements pose a substantial challenge to image registration algorithms, which generally assume smooth deformations. Two prominent cases occur in 4DCT lung scans. The first instance exists at the lung-thorax-boundary, where due to high elasticities and expansion properties, lungs exhibit higher displacements than the surrounding thoracic cavity, leading to sliding motions along their interface. Discontinuous motion is facilitated through a piecewise registration framework, in which inter-domain boundary interactions are constrained via collision detection, and intra-domain deformation smoothness is governed by the Large Deformation Diffeomorphic Metric Mapping (LDDMM) model. The second case with discontinuous displacements is found between lung lobes along the separating lung fissures. A fissure reconstruction algorithm for sparse segmentation is presented, improving geometric lung representation. Utilizing a refined Free-Form Deformation model for lobe-on-lobe registration that permits lobar sliding and prevents self-intersection, this approach examines discontinuities around the pulmonary fissures. Both cases are evaluated on synthetic and medical data, with boundary inconsistency results and average registration metrics on the DIRLAB dataset comparable to other approaches addressing sliding motion."
+  "icon": "alscher.ea25.png",
+  "month": "July",
+  "abstract": "Discontinuous displacements pose a substantial challenge to image registration algorithms, which generally assume smooth deformations. Two prominent cases occur in 4DCT lung scans. The first instance exists at the lung-thorax-boundary, where due to high elasticities and expansion properties, lungs exhibit higher displacements than the surrounding thoracic cavity, leading to sliding motions along their interface. Discontinuous motion is facilitated through a piecewise registration framework, in which inter-domain boundary interactions are constrained via collision detection, and intra-domain deformation smoothness is governed by the Large Deformation Diffeomorphic Metric Mapping (LDDMM) model. The second case with discontinuous displacements is found between lung lobes along the separating lung fissures. A fissure reconstruction algorithm for sparse segmentation is presented, improving geometric lung representation. Utilizing a refined Free-Form Deformation model for lobe-on-lobe registration that permits lobar sliding and prevents self-intersection, this approach examines discontinuities around the pulmonary fissures. Both cases are evaluated on synthetic and medical data, with boundary inconsistency results and average registration metrics on the DIRLAB dataset comparable to other approaches addressing sliding motion.",
+  "links": {
+    "doi": [
+      "https://doi.org/10.1109/ACCESS.2025.3588760"
+    ],
+    "paper": [
+      "alscher.ea25.pdf"
+    ],
+    "publisher": [
+      "https://ieeexplore.ieee.org/abstract/document/11079567"
+    ]
+  }
 }

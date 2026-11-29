@@ -1,4 +1,9 @@
 {
-  "title" : "General Robust Interface Tracking meshes in 2D (GRIT).",
-  "code-link": "https://github.com/H2020-MSCA-ITN-rainbow/GRIT",
+  "title": "GRIT",
+  "description": "General Robust Interface Tracking meshes in 2D.",
+  "links": {
+    "code": [
+      "https://github.com/H2020-MSCA-ITN-rainbow/GRIT"
+    ]
+  }
 }

@@ -1,18 +1,33 @@
 {
-  "title" : "Policy-space Interpolation for Physics-based Characters.",
-  "authors" : ["Michele Rocca", "Sheldon Andrews", "Kenny Erleben"],
-  "venue" : "Proceedings of the ACM on Computer Graphics and Interactive Techniques, Volume 8, Issue 4, Article No.: 61, Pages 1 - 22.",
-  "doi-link" : "https://doi.org/10.1145/3747863",
-  "publisher-link": "https://dl.acm.org/doi/10.1145/3747863",
-  "icon-link" : "rocca.ea25b.png",
-  "paper-link" : "rocca.ea25b.pdf",
-  "video-link" : "https://www.youtube.com/watch?v=Td2kF6pudXw",
-  "web-link" : "https://michelerocca.github.io/projects/policy-space_linterp/",
-  "month" : "August",
-  "year" : "2025",
-  "corresponding": "False",
-  "reviewed": "True",
+  "title": "Policy-space Interpolation for Physics-based Characters.",
+  "authors": [
+    "Michele Rocca",
+    "Sheldon Andrews",
+    "Kenny Erleben"
+  ],
+  "venue": "Proceedings of the ACM on Computer Graphics and Interactive Techniques, Volume 8, Issue 4, Article No.: 61, Pages 1 - 22.",
+  "year": 2025,
+  "corresponding": false,
+  "reviewed": true,
   "type": "journal",
-  "BFI": "1",
-  "abstract" : "Controllers for physics-based humanoids often rely on reference animations to synthesize plausible motion trajectories for task-driven control. When the controller is a deep reinforcement learning policy, the output of several controllers can be combined to enhance controller robustness and synthesize new motion variations. However, this requires evaluating several policies at each timestep and combining their outputs, which can be computationally costly. In this work, we propose an alternative approach that combines individual controllers using linear interpolation of network parameters, thereby requiring only a single policy evaluation per timestep. Our method employs a graph-based weight regularization strategy to ensure that similar motions generate similar policy weights during training. We show that this technique produces visually indistinguishable outcomes compared to blending controller outputs, and that the approach easily integrates new control policies without retraining existing ones. We further demonstrate that interpolating or perturbing individual layers results in novel variations of the internal motion pattern that cannot be easily achieved by operating on the actions. This opens a path toward improved variability in controller networks by manipulating their weights. Several compelling use cases demonstrate the benefits of our approach, including interactive control and synthesizing motion variations."
+  "icon": "rocca.ea25b.png",
+  "month": "August",
+  "abstract": "Controllers for physics-based humanoids often rely on reference animations to synthesize plausible motion trajectories for task-driven control. When the controller is a deep reinforcement learning policy, the output of several controllers can be combined to enhance controller robustness and synthesize new motion variations. However, this requires evaluating several policies at each timestep and combining their outputs, which can be computationally costly. In this work, we propose an alternative approach that combines individual controllers using linear interpolation of network parameters, thereby requiring only a single policy evaluation per timestep. Our method employs a graph-based weight regularization strategy to ensure that similar motions generate similar policy weights during training. We show that this technique produces visually indistinguishable outcomes compared to blending controller outputs, and that the approach easily integrates new control policies without retraining existing ones. We further demonstrate that interpolating or perturbing individual layers results in novel variations of the internal motion pattern that cannot be easily achieved by operating on the actions. This opens a path toward improved variability in controller networks by manipulating their weights. Several compelling use cases demonstrate the benefits of our approach, including interactive control and synthesizing motion variations.",
+  "links": {
+    "doi": [
+      "https://doi.org/10.1145/3747863"
+    ],
+    "paper": [
+      "rocca.ea25b.pdf"
+    ],
+    "publisher": [
+      "https://dl.acm.org/doi/10.1145/3747863"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Td2kF6pudXw"
+    ],
+    "website": [
+      "https://michelerocca.github.io/projects/policy-space_linterp/"
+    ]
+  }
 }

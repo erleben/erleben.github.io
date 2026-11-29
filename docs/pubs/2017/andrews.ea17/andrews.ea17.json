@@ -1,14 +1,21 @@
 {
-  "title" : "Constraint Reordering for Iterative Multi-Body Simulation with Contact.",
-  "authors" : ["Sheldon Andrews", "Kenny Erleben", "Paul G. Kry", "Marek Teichmann"],
-  "venue" : "ECCOMAS Thematic Conference on Multibody Dynamics, Prague, Czech Republic.",
-  "icon-link" : "andrews.ea17.png",
-  "month" : "June",
-  "year" : "2017",
-  "abstract-link" : "andrews.ea17.pdf",
-  "corresponding": "True",
-  "reviewed": "True",
+  "title": "Constraint Reordering for Iterative Multi-Body Simulation with Contact.",
+  "authors": [
+    "Sheldon Andrews",
+    "Kenny Erleben",
+    "Paul G. Kry",
+    "Marek Teichmann"
+  ],
+  "venue": "ECCOMAS Thematic Conference on Multibody Dynamics, Prague, Czech Republic.",
+  "year": 2017,
+  "corresponding": true,
+  "reviewed": true,
   "type": "abstract",
-  "BFI": "None"
-
+  "icon": "andrews.ea17.png",
+  "month": "June",
+  "links": {
+    "abstract": [
+      "andrews.ea17.pdf"
+    ]
+  }
 }

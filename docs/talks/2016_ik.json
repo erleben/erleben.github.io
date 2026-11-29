@@ -1,7 +1,12 @@
 {
-  "title" : "Inverse Kinematics.",
-  "video-link" : "https://www.youtube.com/watch?v=8S-txySveow&list=PLNtAp--Nfuip-5dDz9wVsZczigV2uI150",
-  "venue" : "Online lectures from Department of Computer Science, University of Copenhagen.",
-  "month" : "February",
-  "year" : "2016"
+  "title": "Inverse Kinematics.",
+  "venue": "Online lectures from Department of Computer Science, University of Copenhagen.",
+  "year": 2016,
+  "type": "talk",
+  "month": "February",
+  "links": {
+    "video": [
+      "https://www.youtube.com/watch?v=8S-txySveow&list=PLNtAp--Nfuip-5dDz9wVsZczigV2uI150"
+    ]
+  }
 }

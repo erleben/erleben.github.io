@@ -1,6 +1,12 @@
 .DS_Store
 .idea/
+.venv/
+.ruff_cache/
+__pycache__/
 docs/.sass-cache/
 docs/_site/
+/_site/
 Gemfile~
+stage/
+docs/pubs/2027/
 docs/pubs/2026/hanehoj.erleben.26/hanehoj.erleben.26.mp4

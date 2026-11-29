@@ -1,17 +1,25 @@
 {
-  "title" : "Numerical Methods for Linear Complementarity Problems in Physics-Based Animation.",
-  "authors" : ["Kenny Erleben"],
-  "abstract" : "This course provides an introduction to the definition of linear complementarity problems (LCPs) and outlines the derivation of a toolbox of numerical methods. It also presents a small convergence study on the methods to illustrate their numerical properties. The course is a good introduction to implementing numerical methods, because it includes tips and tricks for implementation based on considerable practical experience.",
-  "code-link" : "https://github.com/erleben/num4lcp",
-  "publisher-link": "http://dl.acm.org/citation.cfm?id=2504443",
-  "icon-link" : "erleben.13.png",
-  "doi-link" : "https://doi.org/10.1145/2504435.2504443",
-  "venue" : "SIGGRAPH '13: ACM SIGGRAPH 2013 Courses, Issue 8, Pages 1–42.",
-  "month" : "July",
-  "year" : "2013",
-  "corresponding": "True",
-  "reviewed": "True",
-  "type": "course notes",
-  "BFI": "2"
+  "title": "Numerical Methods for Linear Complementarity Problems in Physics-Based Animation.",
+  "authors": [
+    "Kenny Erleben"
+  ],
+  "venue": "SIGGRAPH '13: ACM SIGGRAPH 2013 Courses, Issue 8, Pages 1–42.",
+  "year": 2013,
+  "corresponding": true,
+  "reviewed": true,
+  "type": "course_notes",
+  "icon": "erleben.13.png",
+  "month": "July",
+  "abstract": "This course provides an introduction to the definition of linear complementarity problems (LCPs) and outlines the derivation of a toolbox of numerical methods. It also presents a small convergence study on the methods to illustrate their numerical properties. The course is a good introduction to implementing numerical methods, because it includes tips and tricks for implementation based on considerable practical experience.",
+  "links": {
+    "code": [
+      "https://github.com/erleben/num4lcp"
+    ],
+    "doi": [
+      "https://doi.org/10.1145/2504435.2504443"
+    ],
+    "publisher": [
+      "http://dl.acm.org/citation.cfm?id=2504443"
+    ]
+  }
 }
-

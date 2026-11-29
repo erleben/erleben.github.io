@@ -1,7 +1,16 @@
 {
-  "title" : "Contact and Friction Simulation for Computer Graphics.",
-  "video-link" : "https://www.youtube.com/watch?v=5JZ-tYHsJKg",
-  "venue" : "Talks from SIGGRAPH'21 Course.",
-  "month" : "November",
-  "year" : "2021"
+  "title": "Contact and Friction Simulation for Computer Graphics — SIGGRAPH course.",
+  "venue": "Co-developed an extensive course on contact modelling, collision detection, and numerical methods for SIGGRAPH 2021 and 2022.",
+  "year": 2021,
+  "type": "teaching",
+  "month": "August",
+  "links": {
+    "doi": [
+      "https://doi.org/10.1145/3450508.3464580",
+      "https://doi.org/10.1145/3532720.3535640"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=5JZ-tYHsJKg"
+    ]
+  }
 }

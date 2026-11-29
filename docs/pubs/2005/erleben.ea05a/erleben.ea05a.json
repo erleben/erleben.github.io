@@ -1,13 +1,20 @@
 {
-  "title" : "Physics-based Animation",
-  "authors" : ["Kenny Erleben", "Jon Sporring", "Knud Henriksen", "Henrik Dohlman"],
-  "venue" : "Charles River Media, Inc. Rockland, MA, USA",
-  "book-link" : "erleben.ea05a.pdf",
-  "icon-link" : "erleben.ea05a.png",
-  "year" : "2005",
-  "corresponding": "True",
-  "reviewed": "True",
+  "title": "Physics-based Animation",
+  "authors": [
+    "Kenny Erleben",
+    "Jon Sporring",
+    "Knud Henriksen",
+    "Henrik Dohlman"
+  ],
+  "venue": "Charles River Media, Inc. Rockland, MA, USA",
+  "year": 2005,
+  "corresponding": true,
+  "reviewed": true,
   "type": "book",
-  "BFI": "None"
+  "icon": "erleben.ea05a.png",
+  "links": {
+    "book": [
+      "erleben.ea05a.pdf"
+    ]
+  }
 }
-

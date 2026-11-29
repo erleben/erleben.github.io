@@ -1,18 +1,36 @@
 {
-  "title" : "Neural Kinematic Bases for Fluids.",
-  "authors" : ["Yibo Liu", "Paul Kry", "Kenny Erleben", "Noam Aigerman", "Sune Darkner", "Teseo Schneider"],
-  "venue" : "SA Conference Papers '25: Proceedings of the SIGGRAPH Asia 2025 Conference Papers, Article No.: 28, Pages 1 - 10",
-  "doi-link" : "https://doi.org/10.1145/3757377.3763925",
-  "publisher-link": "https://dl.acm.org/doi/10.1145/3757377.3763925",
-  "icon-link" : "liu.ea25.png",
-  "paper-link" : "liu.ea25.pdf",
-  "arxiv-link" : "https://arxiv.org/abs/2504.15657",
-  "video-link" : "https://www.youtube.com/watch?v=vy87yELfT3A",
-  "month" : "December",
-  "year" : "2025",
-  "corresponding": "False",
-  "reviewed": "True",
+  "title": "Neural Kinematic Bases for Fluids.",
+  "authors": [
+    "Yibo Liu",
+    "Paul Kry",
+    "Kenny Erleben",
+    "Noam Aigerman",
+    "Sune Darkner",
+    "Teseo Schneider"
+  ],
+  "venue": "SA Conference Papers '25: Proceedings of the SIGGRAPH Asia 2025 Conference Papers, Article No.: 28, Pages 1 - 10",
+  "year": 2025,
+  "corresponding": false,
+  "reviewed": true,
   "type": "conference",
-  "BFI": "1",
-  "abstract" : "We propose mesh-free fluid simulations that exploit a kinematic neural basis for velocity fields represented by an MLP. We design a set of losses that ensures that these neural bases satisfy fundamental physical properties such as orthogonality, divergence-free, boundary alignment, and smoothness. Our neural bases can then be used to fit an input sketch of a flow, which will inherit the same fundamental properties from the bases. We then can animate such flow in real-time using standard time integrators. Our neural bases can accommodate different domains and naturally extend to three dimensions."
+  "icon": "liu.ea25.png",
+  "month": "December",
+  "abstract": "We propose mesh-free fluid simulations that exploit a kinematic neural basis for velocity fields represented by an MLP. We design a set of losses that ensures that these neural bases satisfy fundamental physical properties such as orthogonality, divergence-free, boundary alignment, and smoothness. Our neural bases can then be used to fit an input sketch of a flow, which will inherit the same fundamental properties from the bases. We then can animate such flow in real-time using standard time integrators. Our neural bases can accommodate different domains and naturally extend to three dimensions.",
+  "links": {
+    "arxiv": [
+      "https://arxiv.org/abs/2504.15657"
+    ],
+    "doi": [
+      "https://doi.org/10.1145/3757377.3763925"
+    ],
+    "paper": [
+      "liu.ea25.pdf"
+    ],
+    "publisher": [
+      "https://dl.acm.org/doi/10.1145/3757377.3763925"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=vy87yELfT3A"
+    ]
+  }
 }

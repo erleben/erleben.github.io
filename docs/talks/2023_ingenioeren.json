@@ -1,7 +1,16 @@
 {
-  "title" : "Digitale tvillinger vinder frem.",
-  "image-link" : "2023_ingenioeren.png",
-  "venue" : "Interviewed by Ingeniøren.",
-  "month" : "April",
-  "year" : "2023"
+  "title": "Digitale tvillinger vinder frem – men løsningen kan være for dyr til SMV’er.",
+  "venue": "Interview for Ingeniøren / Tech Management on digital-twin adoption and cost barriers for small and medium-sized businesses.",
+  "year": 2023,
+  "type": "outreach",
+  "month": "April",
+  "day": 28,
+  "links": {
+    "image": [
+      "2023_ingenioeren.png"
+    ],
+    "source": [
+      "https://techmanagement.dk/artikel/digitale-tvillinger-vinder-frem-men-loesningen-kan-vaere-dyr-til-smver"
+    ]
+  }
 }

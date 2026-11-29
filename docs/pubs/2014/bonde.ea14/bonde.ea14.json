@@ -1,21 +1,26 @@
 {
-  "title" : "Disjoint Domains Interactions Framework for Hyperelastic Simulations.",
-  "authors" : ["Ulrik Bonde", "Marek K. Misztal", "Vincent Visseq", "Kenny Erleben"],
-  "abstract" : "Contact interactions in the modeling of biomechanical systems are often simplified as Dirichlet or Neumann boundary conditions. The aim of this work is to propose a generic framework for the simulation of biomechanical disjoint domains and large transformations.",
-  "video-link" : ["https://youtu.be/IvUc364Xn4g", "https://youtu.be/t6f0mf2Pxhk"],
-  "abstract-link" : "https://congress.cimne.com/iacm-eccomas2014/admin/files/fileabstract/a3793.pdf",
-  "month" : "July",
-  "year" : "2014",
-  "icon-link" : "bonde.ea14.png",
-  "venue" : "World Congress on Computational Mechanics (WCCM XI).",
-  "corresponding": "True",
-  "reviewed": "True",
+  "title": "Disjoint Domains Interactions Framework for Hyperelastic Simulations.",
+  "authors": [
+    "Ulrik Bonde",
+    "Marek K. Misztal",
+    "Vincent Visseq",
+    "Kenny Erleben"
+  ],
+  "venue": "World Congress on Computational Mechanics (WCCM XI).",
+  "year": 2014,
+  "corresponding": true,
+  "reviewed": true,
   "type": "abstract",
-  "BFI": "None"
+  "icon": "bonde.ea14.png",
+  "month": "July",
+  "abstract": "Contact interactions in the modeling of biomechanical systems are often simplified as Dirichlet or Neumann boundary conditions. The aim of this work is to propose a generic framework for the simulation of biomechanical disjoint domains and large transformations.",
+  "links": {
+    "abstract": [
+      "https://congress.cimne.com/iacm-eccomas2014/admin/files/fileabstract/a3793.pdf"
+    ],
+    "video": [
+      "https://youtu.be/IvUc364Xn4g",
+      "https://youtu.be/t6f0mf2Pxhk"
+    ]
+  }
 }
-
-
-
-
-
-

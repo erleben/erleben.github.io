@@ -1,0 +1,18 @@
+{
+  "title": "Computational Methods in Simulation (CMIS) — course development and open teaching materials.",
+  "venue": "Served as course coordinator for DIKU’s MSc course from at least 2013/14, teaching students to implement finite difference, finite volume, and finite element simulation methods. Co-developed a freely available online version during the COVID-19 pandemic with video lectures, slides, exercises, and Jupyter notebooks, credited to Kenny Erleben, Melanie Ganz-Benjaminsen, and François Lauze.",
+  "year": 2014,
+  "type": "teaching",
+  "month": "February",
+  "links": {
+    "materials": [
+      "https://diku-dk.github.io/cmis-online/"
+    ],
+    "course": [
+      "https://kurser.ku.dk/course/ndak12006u"
+    ],
+    "archive": [
+      "https://kurser.ku.dk/archive/2013-2014/course/NDAK12006U"
+    ]
+  }
+}

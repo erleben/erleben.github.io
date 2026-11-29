@@ -1,2 +1,16 @@
-theme: jekyll-theme-minimal
-logo: /assets/img/logo.png
+title: Kenny Erleben
+description: Professor of computer graphics and simulation, working on numerical methods, differentiable simulation, and virtual human twins.
+url: https://erleben.github.io
+lang: en
+author:
+  name: Kenny Erleben
+  email: kenny@di.ku.dk
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - scripts
+  - tests
+  - Gemfile
+  - Gemfile.lock

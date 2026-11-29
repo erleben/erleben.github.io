@@ -1,4 +1,9 @@
 {
-  "title" : "Numerical methods (NUM) for (4) linear complementarity problems (LCP) in physics-based animation (num4lcp).",
-  "code-link": "https://github.com/erleben/num4lcp",
+  "title": "num4lcp",
+  "description": "Numerical methods for linear complementarity problems in physics-based animation.",
+  "links": {
+    "code": [
+      "https://github.com/erleben/num4lcp"
+    ]
+  }
 }

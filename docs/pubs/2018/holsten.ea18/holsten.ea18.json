@@ -1,20 +1,38 @@
 {
-  "title" : "Local Models for Data Driven Inverse Kinematics of Soft Robots.",
-  "authors" : ["Fredrik Holsten", "Sune Darkner", "Morten P. Engell-Nørregård", "Kenny Erleben"],
-  "abstract" : "Soft robots are attractive because they have the potential of being safer, faster and cheaper than traditional rigid robots. If we can predict the shape of a soft robot for a given set of control parameters, then we can solve the inverse problem: to find an optimal set of control parameters for a given shape. This work takes a data-driven approach to create multiple local inverse models. This has two benefits: (1) We overcome the reality gap and (2) we gain performance and naive parallelism from using local models. Furthermore, we empirically prove that our approach outperforms a higher order global model.",
-  "code-link" : "https://github.com/erleben/pySoRo",
-  "video-link" : "https://youtu.be/edTy_Flbrk8",
-  "venue" : "SCA Posters '18: Proceedings of the Conference on Computer Animation, Pages 7–8.",
-  "doi-link" : "https://doi.org/10.2312/sca.20181186",
-  "abstract-link": "holsten.ea18.abstract.pdf",
-  "publisher-link": "https://diglib.eg.org/xmlui/handle/10.2312/sca20181186",
-  "poster-link" : "https://diglib.eg.org/xmlui/bitstream/handle/10.2312/sca20181186/poster1004.pdf?sequence=2&isAllowed=y",
-  "icon-link" : "holsten.ea18.png",
-  "month" : "June",
-  "year" : "2018",
-  "prize" : "Best Poster Prize.",
-  "corresponding": "True",
-  "reviewed": "True",
+  "title": "Local Models for Data Driven Inverse Kinematics of Soft Robots.",
+  "authors": [
+    "Fredrik Holsten",
+    "Sune Darkner",
+    "Morten P. Engell-Nørregård",
+    "Kenny Erleben"
+  ],
+  "venue": "SCA Posters '18: Proceedings of the Conference on Computer Animation, Pages 7–8.",
+  "year": 2018,
+  "corresponding": true,
+  "reviewed": true,
   "type": "poster",
-  "BFI": "None"
+  "icon": "holsten.ea18.png",
+  "month": "June",
+  "abstract": "Soft robots are attractive because they have the potential of being safer, faster and cheaper than traditional rigid robots. If we can predict the shape of a soft robot for a given set of control parameters, then we can solve the inverse problem: to find an optimal set of control parameters for a given shape. This work takes a data-driven approach to create multiple local inverse models. This has two benefits: (1) We overcome the reality gap and (2) we gain performance and naive parallelism from using local models. Furthermore, we empirically prove that our approach outperforms a higher order global model.",
+  "prize": "Best Poster Prize.",
+  "links": {
+    "abstract": [
+      "holsten.ea18.abstract.pdf"
+    ],
+    "code": [
+      "https://github.com/erleben/pySoRo"
+    ],
+    "doi": [
+      "https://doi.org/10.2312/sca.20181186"
+    ],
+    "poster": [
+      "https://diglib.eg.org/xmlui/bitstream/handle/10.2312/sca20181186/poster1004.pdf?sequence=2&isAllowed=y"
+    ],
+    "publisher": [
+      "https://diglib.eg.org/xmlui/handle/10.2312/sca20181186"
+    ],
+    "video": [
+      "https://youtu.be/edTy_Flbrk8"
+    ]
+  }
 }

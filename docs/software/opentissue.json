@@ -1,4 +1,9 @@
 {
-  "title" : "OpenTissue is a collection of generic algorithms and data structures for rapid development of interactive modeling and simulation, (OpenTissue).",
-  "code-link": "https://github.com/erleben/OpenTissue",
+  "title": "OpenTissue",
+  "description": "Generic algorithms and data structures for rapid development of interactive modelling and simulation.",
+  "links": {
+    "code": [
+      "https://github.com/erleben/OpenTissue"
+    ]
+  }
 }

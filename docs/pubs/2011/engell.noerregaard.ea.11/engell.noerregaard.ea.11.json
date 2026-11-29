@@ -1,22 +1,15 @@
 {
-  "title" : "Distance-field based joint-limits for biomechanic joint models.",
-  "authors" : ["Morten Poll Engell-Nørregård", "Sarah Niebe", "Kenny Erleben"],
-  "abstract" : "",
-  "video-link" : [""],
-  "abstract-link" : "",
-  "month" : "",
-  "year" : "2011",
-  "icon-link" : "engell.noerregaard.ea.11.png",
-  "venue" : "Abstract from Euromech Colloquium 511, Ponta Delgada, Portugal.",
-  "corresponding": "True",
-  "reviewed": "True",
+  "title": "Distance-field based joint-limits for biomechanic joint models.",
+  "authors": [
+    "Morten Poll Engell-Nørregård",
+    "Sarah Niebe",
+    "Kenny Erleben"
+  ],
+  "venue": "Abstract from Euromech Colloquium 511, Ponta Delgada, Portugal.",
+  "year": 2011,
+  "corresponding": true,
+  "reviewed": true,
   "type": "abstract",
-  "BFI": "None",
-  "Note": "Impossible to find abstract online or any real trace from this work."
+  "icon": "engell.noerregaard.ea.11.png",
+  "note": "Impossible to find abstract online or any real trace from this work."
 }
-
-
-
-
-
-
